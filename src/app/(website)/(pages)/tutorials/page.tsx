@@ -222,7 +222,7 @@ export default function TutorialsPage() {
 
           <p className="mt-4 max-w-2xl leading-7 text-slate-300">
             Use Edu2Skill to explore concepts and prepare questions while you
-            study. Live AI responses will be connected in a later step.
+            study. 
           </p>
 
           <Link
